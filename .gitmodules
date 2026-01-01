@@ -1,0 +1,30 @@
+[submodule "Barsotion-AH1"]
+	path = Barsotion-AH1
+	url = git@github.com:Barsy-Barsevich/Barsotion-AH1.git
+[submodule "AH1"]
+	path = AH1
+	url = git@github.com:Barsy-Barsevich/Barsotion-AH1.git
+[submodule "AH2"]
+	path = AH2
+	url = git@github.com:Barsy-Barsevich/Barsotion-AH2.git
+[submodule "AH3"]
+	path = AH3
+	url = git@github.com:Barsy-Barsevich/AH3-hardware.git
+[submodule "AH4"]
+	path = AH4
+	url = git@github.com:Barsy-Barsevich/Barsotion-AH4.git
+[submodule "DeltaAnomalain"]
+	path = DeltaAnomalain
+	url = git@github.com:Barsy-Barsevich/Barsotion-GBK-DeltaAnomalain.git
+[submodule "GammaAnomalain"]
+	path = GammaAnomalain
+	url = git@github.com:Barsy-Barsevich/Barsotion-GBK-GammaAnomalain.git
+[submodule "TA"]
+	path = TA
+	url = git@github.com:Barsy-Barsevich/Barsotion-TA.git
+[submodule "EA"]
+	path = EA
+	url = git@github.com:Barsy-Barsevich/Barsotion-EA.git
+[submodule "PL1"]
+	path = PL1
+	url = git@github.com:Barsy-Barsevich/Barsotion-PL1.git
